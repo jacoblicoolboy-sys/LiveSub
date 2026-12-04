@@ -1,0 +1,15 @@
+# 运行环境与模型（体积大，不入库）
+.venv/
+python311/
+models/
+
+# 本地配置（可能含大模型 API Key，绝对不能提交）
+config.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 日志与临时文件
+*.log

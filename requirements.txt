@@ -1,0 +1,13 @@
+# 实时字幕 LiveSub 依赖
+# 国内安装建议：pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple/
+
+faster-whisper==1.2.1
+ctranslate2>=4.5
+soundcard==0.4.6
+numpy>=1.24
+requests>=2.31
+translators==6.0.4
+
+# 可选：想让 NVIDIA 显卡跑识别时再装（约 1.2GB，装完把设置里的"计算设备"选 cuda 或 auto）
+# nvidia-cublas-cu12
+# nvidia-cudnn-cu12
