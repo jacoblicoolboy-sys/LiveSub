@@ -158,7 +158,7 @@ class App:
         # ---- 状态行 ----
         stat = tk.Frame(r, bg=BG)
         stat.pack(fill="x", padx=18, pady=(6, 0))
-        self.lbl_status = tk.Label(stat, text="就绲 · 选好音频来源后点「开始监听」", bg=BG, fg=FG_DIM,
+        self.lbl_status = tk.Label(stat, text="就绪 · 选好音频来源后点「开始监听」", bg=BG, fg=FG_DIM,
                                    anchor="w", font=("Microsoft YaHei UI", 9))
         self.lbl_status.pack(side="left")
         self.lbl_level = tk.Label(stat, text="▁▁▁▁▁▁▁▁", bg=BG, fg=ACCENT,

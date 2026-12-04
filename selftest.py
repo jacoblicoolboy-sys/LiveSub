@@ -64,7 +64,7 @@ def test_asr(wav=None, model_size="base", lang=None):
     from config import load_config
     cfg = load_config()
     model, desc = load_model(model_size, cfg.get("asr_device", "auto"), log=print)
-    print("模型就绲：", desc)
+    print("模型就绪：", desc)
     if not wav:
         print("（未提供 wav，跳过识别测试）")
         return
